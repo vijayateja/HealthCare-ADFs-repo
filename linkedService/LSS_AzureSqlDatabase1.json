@@ -1,0 +1,23 @@
+{
+	"name": "LSS_AzureSqlDatabase1",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "careesyncc-server.database.windows.net",
+			"database": "sql-db-caree",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "databelli",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "LSS_AzureKeyVault",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "mettadata-db-pwd"
+			}
+		}
+	}
+}
