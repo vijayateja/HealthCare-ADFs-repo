@@ -1,6 +1,11 @@
 {
 	"name": "PL_SOURCE_TO_SILVER_INNER",
 	"properties": {
+		"parameters": {
+			"Table_id": {
+				"type": "string"
+			}
+		},
 		"annotations": []
 	}
 }
