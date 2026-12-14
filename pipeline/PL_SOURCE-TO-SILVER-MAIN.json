@@ -51,7 +51,7 @@
 					"isSequential": false,
 					"activities": [
 						{
-							"name": "Set variable1",
+							"name": "Set Start time",
 							"type": "SetVariable",
 							"dependsOn": [],
 							"policy": {
@@ -79,6 +79,9 @@
 		},
 		"variables": {
 			"test": {
+				"type": "String"
+			},
+			"Start_time": {
 				"type": "String"
 			}
 		},
